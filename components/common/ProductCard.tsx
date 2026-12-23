@@ -1,8 +1,8 @@
 import Image from "next/image";
 import { formatPrice } from "@/lib/utils";
-import AddToCartButton, { type CartProduct } from "./AddToCartButton";
+import AddToCartButton from "./AddToCartButton";
 
-function ProductCard({ product }: { product: CartProduct & { slug: string } }) {
+function ProductCard({ product }: { product: any}) {
   return (
     <li>
 
