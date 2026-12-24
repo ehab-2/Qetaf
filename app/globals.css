@@ -38,8 +38,6 @@
   --radius: 0.5rem;
 }
 
-
-
 @theme inline {
   --color-background: hsl(var(--background));
   --color-foreground: hsl(var(--foreground));
@@ -81,7 +79,37 @@
   --radius-xl: calc(var(--radius) + 4px);
 
   --font-sans: var(--font-cairo);
-  --font-display: var(--font-amiri);
+  --font-display: var(--font-lalezar);
+}
+
+@theme {
+  --animate-bean-float: bean-float 6s ease-in-out infinite;
+  --animate-fade-up: fade-up 0.4s ease-out backwards;
+  --animate-pop-in: pop-in 0.5s ease-out backwards;
+
+  @keyframes bean-float {
+    0%,
+    100% {
+      transform: translate(0, 0) rotate(0deg);
+    }
+    50% {
+      transform: translate(6px, -22px) rotate(18deg);
+    }
+  }
+
+  @keyframes fade-up {
+    from {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+  }
+
+  @keyframes pop-in {
+    from {
+      opacity: 0;
+      transform: scale(0.85);
+    }
+  }
 }
 
 Button {
@@ -97,7 +125,6 @@ Button {
     @apply bg-background text-foreground font-sans;
   }
 }
-
 
 @utility container {
   width: 100%;
@@ -124,4 +151,3 @@ Button {
     padding-block: 5rem;
   }
 }
-

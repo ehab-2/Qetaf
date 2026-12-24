@@ -20,15 +20,7 @@ function Header() {
     <header className="fixed inset-x-0 top-0 z-50 bg-background">
       <div className="container flex flex-wrap items-center justify-between py-3">
         <Link href={Routes.ROOT} aria-label="Home">
-          <Image
-            src="/Logo.webp"
-            alt="Logo"
-            width={355}
-            height={263}
-            sizes="72px"
-            preload={true}
-            className="h-12 w-auto object-contain"
-          />
+          <p className="font-display text-4xl">قِطَاف</p>
         </Link>
 
         <div className="flex items-center gap-3 md:order-3">

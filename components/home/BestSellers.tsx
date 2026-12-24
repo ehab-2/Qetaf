@@ -1,5 +1,6 @@
 import Link from "next/link";
 import ProductsGrid from "../common/ProductsGrid";
+import { MdOutlineKeyboardDoubleArrowLeft } from "react-icons/md";
 
 const bestSellers = [
   {
@@ -40,11 +41,11 @@ export default function BestSellers() {
   return (
     <section className="bg-primary section-padding text-primary-foreground">
       <div className="container">
-        <div className="mb-8 flex items-end justify-between gap-4 lg:mb-10">
+        <div className="mb-8 flex items-center justify-between gap-4 lg:mb-10">
           <h2 className="font-display text-3xl lg:text-5xl">الأكثر طلباً</h2>
           <Link
             href="/shop"
-            className="font-semibold text-card transition-opacity hover:opacity-75"
+            className="flex items-center gap-1 font-bold text-[18px] pb-1.5 text-card transition-opacity hover:opacity-75"
           >
             عرض كل المنتجات
           </Link>

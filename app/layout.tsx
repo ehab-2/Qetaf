@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { Cairo, Amiri } from "next/font/google";
+import { Cairo, Lalezar } from "next/font/google";
 import "./globals.css";
 import { cn } from "@/lib/utils";
 import Header from "@/components/common/Header";
@@ -10,10 +10,10 @@ const cairo = Cairo({
   variable: "--font-cairo",
 });
 
-const amiri = Amiri({
+const lalezar = Lalezar({
   subsets: ["arabic", "latin"],
-  weight: "700",
-  variable: "--font-amiri",
+  weight: "400",
+  variable: "--font-lalezar",
 });
 
 export const metadata: Metadata = {
@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" dir="rtl">
-      <body className={cn(`${cairo.variable} ${amiri.variable}`)}>
+      <body className={cn(`${cairo.variable} ${lalezar.variable}`)}>
         <Header />
         {children}
       </body>
