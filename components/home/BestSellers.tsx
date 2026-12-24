@@ -42,10 +42,10 @@ export default function BestSellers() {
     <section className="bg-primary section-padding text-primary-foreground">
       <div className="container">
         <div className="mb-8 flex items-center justify-between gap-4 lg:mb-10">
-          <h2 className="font-display text-3xl lg:text-5xl">الأكثر طلباً</h2>
+          <h2 className="font-display text-4xl lg:text-5xl">الأكثر طلباً</h2>
           <Link
             href="/shop"
-            className="flex items-center gap-1 font-bold text-[18px] pb-1.5 text-card transition-opacity hover:opacity-75"
+            className="flex items-center gap-1 font-bold text-[15px] sm:text-[18px] pb-1.5 text-card transition-opacity hover:opacity-75"
           >
             عرض كل المنتجات
           </Link>
